@@ -1,0 +1,30 @@
+<svg width="256" height="256" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="miao-crystal-grad" x1="30" y1="30" x2="70" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8a1e8" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#ffb3c6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffd885" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <circle cx="50" cy="56" r="32" fill="url(#miao-crystal-grad)" stroke="#332c27" stroke-width="2.6"/>
+    <path d="M30 46 C30 31 40 23 50 23 C60 23 70 31 70 46 C70 50 66 54 50 54 C34 54 30 50 30 46 Z" fill="#ffffff" stroke="#332c27" stroke-width="2.6"/>
+    <path d="M36 30 L29 13 L44 25" fill="#ffffff" stroke="#332c27" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="34,26 31,17 39,23" fill="#ff85a1"/>
+    <path d="M64 30 L71 13 L56 25" fill="#ffffff" stroke="#332c27" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="66,26 69,17 61,23" fill="#ff85a1"/>
+    <circle cx="43" cy="39" r="5" fill="#332c27"/>
+    <circle cx="44.5" cy="37.5" r="1.8" fill="#ffffff"/>
+    <circle cx="57" cy="39" r="5" fill="#332c27"/>
+    <circle cx="58.5" cy="37.5" r="1.8" fill="#ffffff"/>
+    <ellipse cx="36" cy="45" rx="3.5" ry="2.2" fill="#ff85a1" opacity="0.65"/>
+    <ellipse cx="64" cy="45" rx="3.5" ry="2.2" fill="#ff85a1" opacity="0.65"/>
+    <polygon points="50,44 48.5,42.5 51.5,42.5" fill="#ff85a1"/>
+    <ellipse cx="38" cy="54" rx="5" ry="3.8" fill="#ffffff" stroke="#332c27" stroke-width="2.2"/>
+    <ellipse cx="62" cy="54" rx="5" ry="3.8" fill="#ffffff" stroke="#332c27" stroke-width="2.2"/>
+    <path d="M50 64 L52 70 L58 72 L52 74 L50 80 L48 74 L42 72 L48 70 Z" fill="#ffffff" opacity="0.95"/>
+    <circle cx="36" cy="70" r="2.2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="64" cy="66" r="1.8" fill="#ffffff" opacity="0.8"/>
+    <path d="M37 88 L63 88 L58 84 L42 84 Z" fill="#d4a359" stroke="#332c27" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+</svg>

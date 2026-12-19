@@ -1,0 +1,70 @@
+<svg width="640" height="150" viewBox="0 0 640 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 小喵命理 × bazi-shensha-mcp 官方头图横幅 -->
+  <rect x="1" y="1" width="638" height="148" rx="24" fill="#fdfaf6" stroke="#f0e6dc" stroke-width="2"/>
+  <!-- 水晶猫 LOGO -->
+  <defs>
+    <linearGradient id="miao-crystal-grad" x1="30" y1="30" x2="70" y2="88" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b8a1e8" stop-opacity="0.6"/>
+      <stop offset="0.5" stop-color="#ffb3c6" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffd885" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(30,26) scale(0.98)">
+    <circle cx="50" cy="56" r="32" fill="url(#miao-crystal-grad)" stroke="#332c27" stroke-width="2.6"/>
+    <path d="M30 46 C30 31 40 23 50 23 C60 23 70 31 70 46 C70 50 66 54 50 54 C34 54 30 50 30 46 Z" fill="#ffffff" stroke="#332c27" stroke-width="2.6"/>
+    <path d="M36 30 L29 13 L44 25" fill="#ffffff" stroke="#332c27" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="34,26 31,17 39,23" fill="#ff85a1"/>
+    <path d="M64 30 L71 13 L56 25" fill="#ffffff" stroke="#332c27" stroke-width="2.6" stroke-linejoin="round"/>
+    <polygon points="66,26 69,17 61,23" fill="#ff85a1"/>
+    <circle cx="43" cy="39" r="5" fill="#332c27"/>
+    <circle cx="44.5" cy="37.5" r="1.8" fill="#ffffff"/>
+    <circle cx="57" cy="39" r="5" fill="#332c27"/>
+    <circle cx="58.5" cy="37.5" r="1.8" fill="#ffffff"/>
+    <ellipse cx="36" cy="45" rx="3.5" ry="2.2" fill="#ff85a1" opacity="0.65"/>
+    <ellipse cx="64" cy="45" rx="3.5" ry="2.2" fill="#ff85a1" opacity="0.65"/>
+    <polygon points="50,44 48.5,42.5 51.5,42.5" fill="#ff85a1"/>
+    <ellipse cx="38" cy="54" rx="5" ry="3.8" fill="#ffffff" stroke="#332c27" stroke-width="2.2"/>
+    <ellipse cx="62" cy="54" rx="5" ry="3.8" fill="#ffffff" stroke="#332c27" stroke-width="2.2"/>
+    <path d="M50 64 L52 70 L58 72 L52 74 L50 80 L48 74 L42 72 L48 70 Z" fill="#ffffff" opacity="0.95"/>
+    <circle cx="36" cy="70" r="2.2" fill="#ffffff" opacity="0.8"/>
+    <circle cx="64" cy="66" r="1.8" fill="#ffffff" opacity="0.8"/>
+    <path d="M37 88 L63 88 L58 84 L42 84 Z" fill="#d4a359" stroke="#332c27" stroke-width="2.2" stroke-linejoin="round"/>
+  </g>
+  <!-- 「小喵命理」萌猫卷尾体字标 -->
+  <g transform="translate(150,20) scale(1.3)" color="#332c27">
+    <!-- 「小」 -->
+    <path d="M36 12 C36 12 37 56 36 62 C35 68 28 68 22 64" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="16" cy="42" rx="5.5" ry="7.5" transform="rotate(-20 16 42)" fill="#ff85a1"/>
+    <ellipse cx="56" cy="42" rx="5.5" ry="7.5" transform="rotate(20 56 42)" fill="#ff85a1"/>
+    <!-- 「喵」 -->
+    <rect x="74" y="32" width="22" height="22" rx="9" stroke="currentColor" stroke-width="7" fill="none"/>
+    <polygon points="76,32 73,24 81,30" fill="#ff85a1"/>
+    <polygon points="94,32 97,24 89,30" fill="#ff85a1"/>
+    <circle cx="85" cy="43" r="3" fill="#ff85a1"/>
+    <path d="M106 18 C118 18 136 18 148 18" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M116 11 L116 25" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <path d="M138 11 L138 25" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <rect x="110" y="32" width="34" height="34" rx="10" stroke="currentColor" stroke-width="7" fill="none"/>
+    <line x1="127" y1="33" x2="127" y2="65" stroke="currentColor" stroke-width="5.5"/>
+    <line x1="111" y1="49" x2="143" y2="49" stroke="currentColor" stroke-width="5.5"/>
+    <!-- 「命」 -->
+    <path d="M190 12 C180 20 168 34 156 42" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+    <path d="M190 12 C200 20 212 34 224 42" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="190" cy="11" r="3.5" fill="#ff85a1"/>
+    <path d="M172 35 C182 37 198 37 208 35" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <path d="M185 45 C181 41 175 44 175 49 C175 55 185 61 185 63 C185 61 195 55 195 49 C195 44 189 41 185 45 Z" fill="#ff85a1"/>
+    <path d="M201 44 L207 44 C211 44 213 47 213 51 C213 56 205 57 205 60 C205 66 211 74 219 72 C223 71 226 66 224 60" stroke="currentColor" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <!-- 「理」 -->
+    <path d="M236 24 C244 23 252 23 258 24" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <path d="M238 42 C244 41 250 41 256 42" stroke="currentColor" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M234 62 C242 63 252 63 260 62" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="247" y1="24" x2="247" y2="62" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <rect x="272" y="16" width="34" height="26" rx="9" stroke="currentColor" stroke-width="7" fill="none"/>
+    <circle cx="289" cy="29" r="4.5" fill="#ff85a1"/>
+    <circle cx="282" cy="25" r="2" fill="#ff85a1"/>
+    <circle cx="296" cy="25" r="2" fill="#ff85a1"/>
+    <line x1="289" y1="18" x2="289" y2="68" stroke="currentColor" stroke-width="7.5" stroke-linecap="round"/>
+    <line x1="268" y1="52" x2="310" y2="52" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+    <line x1="264" y1="68" x2="314" y2="68" stroke="currentColor" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,8 +1,20 @@
 # BaZi ShenSha MCP Server (八字神煞 MCP 服务)
 
+<div align="center">
+
+<img src="docs/banner.svg" alt="小喵命理 · BaZi ShenSha MCP" width="620"/>
+
+# BaZi ShenSha MCP Server (八字神煞 MCP 服务)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![Protocol: Model Context Protocol](https://img.shields.io/badge/protocol-Model%20Context%20Protocol-green.svg)](https://modelcontextprotocol.io/)
+
+**由 [小喵命理](https://www.zwds.org) 官方出品** · 已在生产环境在线排盘服务中稳定运行
+
+🌐 [小喵命理官网](https://www.zwds.org) &nbsp;|&nbsp; 🧭 [八字排盘在线体验](https://bz.zwds.org) &nbsp;|&nbsp; 🐾 [排盘平台](https://pp.zwds.org)
+
+</div>
 
 严格依据经典文献**《八字神煞大全详解》**构建的正统八字命理神煞计算引擎与 [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) 微服务。
 
@@ -36,6 +48,7 @@
 - [常见问题 FAQ](#常见问题-faq)
 - [贡献指南](#贡献指南)
 - [免责声明](#免责声明)
+- [关于 · 小喵命理](#关于--小喵命理-)
 - [开源协议](#开源协议)
 
 ---
@@ -181,6 +194,10 @@ bazi-shensha-mcp/
 ├── server.py                  # MCP Server 入口：注册工具、管理 stdio/sse/pipe 三种传输
 ├── service/
 │   └── shensha_engine.py      # 核心规则引擎：全部查法表、纳音表、太极点判定与注解
+├── docs/
+│   ├── banner.svg             # 「小喵命理 × bazi-shensha-mcp」官方头图横幅
+│   ├── logo-cat.svg           # 小喵命理「水晶猫」品牌 LOGO
+│   └── wordmark-xiaomiao.svg  # 「小喵命理」萌猫卷尾体官方字标
 ├── requirements.txt           # 依赖清单 (mcp<2, pydantic>=2.10.0)
 ├── README.md                  # 本文档
 ├── LICENSE                    # MIT 开源协议
@@ -424,6 +441,26 @@ MCP Python SDK 2.x 对 FastMCP 接口有破坏性变更。为保证 `FastMCP` �
 - 命理学说属于中国民俗文化范畴，**不具备科学依据**，输出结果不构成任何医疗、投资、婚恋、职业建议；
 - 请理性看待计算结果，请勿用于诈骗、封建迷信营销或其他违法用途。使用者需自行承担使用风险；
 - 本项目按「现状」提供，作者不对任何因使用本软件而产生的直接或间接损失承担责任。
+
+---
+
+## 关于 · 小喵命理 🐾
+
+<div align="center">
+
+<img src="docs/logo-cat.svg" alt="小喵命理 水晶猫 LOGO" width="96"/>
+
+**小喵命理 Xiaomiao Mingli**
+
+</div>
+
+本项目由 **小喵命理** 团队出品与维护。小喵命理致力于用现代工程化方式重构传统命理体验——把古典子平、紫微斗数、神煞体系做成可验证、可溯源、高并发的算法服务。
+
+- 🌐 **官方网站**：[https://www.zwds.org](https://www.zwds.org)
+- 🧭 **八字排盘**：[https://bz.zwds.org](https://bz.zwds.org)
+- 🐾 **排盘平台**：[https://pp.zwds.org](https://pp.zwds.org)
+
+> 本引擎即小喵命理线上八字排盘服务的神煞核心，已在生产环境中长期稳定运行。
 
 ---
 
